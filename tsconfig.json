@@ -1,0 +1,42 @@
+{
+  "compilerOptions": {
+    // File Layout
+    "rootDir": "./src",       // your source files
+    "outDir": "./dist",       // compiled JS goes here
+
+    // Environment & Module
+    "module": "nodenext",     // ES modules for Node.js
+    "target": "es2020",       // modern Node features
+    "lib": ["ESNext"],        // ESNext library features
+    "moduleResolution": "nodenext",
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+
+    // Type Checking
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "skipLibCheck": true,
+
+    // Outputs
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+    "emitDeclarationOnly": true,
+
+    // Module Import Options
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "allowImportingTsExtensions": true,   // allows optional .ts imports
+    "moduleDetection": "force",
+
+    // Node types
+    "types": ["node"]
+  },
+
+  // Include your source files
+  "include": ["src/**/*.ts"],
+
+  // Exclude node_modules and build output
+  "exclude": ["node_modules", "dist"]
+}
